@@ -29,6 +29,15 @@ This is a reproducible research scaffold, not a completed Pakistan field study.
 
 No Pakistan road, hospital, population or flood raster is bundled. The synthetic generator is only for checking the code and experimental protocol. Its output must not be described as observed flood data or evidence of model performance in Pakistan.
 
+## v0.2: first real-data run (in progress)
+
+`notebooks/kaggle_floodlink_v02.ipynb` runs on Kaggle (CPU, internet on). It downloads the UNOSAT satellite-detected water extent for Sindh on 31 August 2022 and the Humanitarian OpenStreetMap Team exports of roads, health facilities and settlements from HDX, records their size and SHA-256, and reports:
+
+- kilometres of each road class that touch flood water;
+- for every settlement within 2 km of a mapped road, the road distance to the nearest health facility (and hospital) before the flood and with flooded segments removed, and how many settlements lose road access entirely.
+
+Treating every segment that touches satellite water as closed is a stress test and gives an upper bound on disruption. The graph and access code is in `src/floodlink_pk/network.py` and is tested offline on toy networks. Results will be added here after the run.
+
 ## Quick start (Mac / Python 3.9+)
 
 ```bash
