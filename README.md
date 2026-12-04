@@ -31,7 +31,7 @@ No Pakistan road, hospital, population or flood raster is bundled. The synthetic
 
 ## v0.2: first real-data run (in progress)
 
-`notebooks/kaggle_floodlink_v02.ipynb` runs on Kaggle (CPU, internet on). It downloads the UNOSAT satellite-detected water extent for Sindh on 31 August 2022 and the Humanitarian OpenStreetMap Team exports of roads, health facilities and settlements from HDX, records their size and SHA-256, and reports:
+`notebooks/kaggle_floodlink_v02.ipynb` runs on Kaggle (CPU, internet on). It downloads a UNOSAT satellite-detected flood extent for the 2022 floods (it prefers the 31 August 2022 Sindh file and records which file it used) and the Humanitarian OpenStreetMap Team exports of roads, health facilities and settlements from HDX, records their size and SHA-256, and reports:
 
 - kilometres of each road class that touch flood water;
 - for every settlement within 2 km of a mapped road, the road distance to the nearest health facility (and hospital) before the flood and with flooded segments removed, and how many settlements lose road access entirely.
