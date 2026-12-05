@@ -77,9 +77,44 @@ figures are an **upper bound**:
 The direction is robust: smaller places lost access far more often than towns and cities, and minor roads flooded
 more than trunk roads and motorways. The size of the effect is not yet a measured result.
 
-**Next (v0.3): sensitivity analysis** before any paper: count a segment as closed only if its midpoint, or more than
-half its length, lies in flood water, and after shrinking the flood polygons by 10–20 m; weight settlements by
-population (WorldPop); check facility counts against an official list.
+## v0.3: how much does the closure rule matter? (5 December 2026)
+
+`notebooks/kaggle_floodlink_v03_sensitivity.ipynb` reruns the same data with three rules for when a road segment is
+closed. Inputs, checksums and outputs are in `results/kaggle-2026-12-05-v03/`.
+
+![Map](results/kaggle-2026-12-05-v03/map.png)
+
+| Closure rule | Roads closed | Cut off from any facility | Cut off from a hospital | Within 25 km of a facility after |
+|---|---|---|---|---|
+| touches flood water (v0.2, upper bound) | 16,531 km (29.4%) | 1,871 (65.2%) | 1,885 (65.7%) | 788 |
+| midpoint in flood water | 12,089 km (21.5%) | 1,625 (56.6%) | 1,636 (57.0%) | 1,031 |
+| start, midpoint and end in flood water | 8,918 km (15.8%) | **963 (33.6%)** | 968 (33.7%) | 1,488 |
+
+The percentages are shares of the 2,875 settlements within 2 km of a mapped road.
+
+**Share cut off from every facility, by settlement type:**
+
+| Settlement type | touches | midpoint | all three points |
+|---|---|---|---|
+| hamlet | 72.0% | 67.3% | 43.5% |
+| village | 65.7% | 57.0% | 33.6% |
+| town | 32.8% | 21.3% | 9.8% |
+| city | 18.2% | 9.1% | 0.0% |
+
+What this shows:
+1. **The headline number depends on the rule.** The share of settlements cut off ranges from 34% to 65%. Even under
+   the strictest rule, where a segment counts as closed only if its start, midpoint and end are all under water, one
+   settlement in three loses road access to every mapped health facility.
+2. **The ranking does not depend on the rule.** Under every rule, hamlets and villages are cut off three to four times
+   as often as towns, and cities least of all.
+3. **Detours shrink, losses do not.** Settlements that stay connected travel a median 0.97 km further under the
+   broadest rule and 0.12 km under the strictest. The main effect of the flood is loss of access, not longer trips.
+
+**Still open before a paper:**
+- shrink the flood polygons by 10–20 m to test edge pixels;
+- weight settlements by population (WorldPop);
+- check the 83 OSM facilities against an official facility list;
+- add a second date to see recovery.
 
 ## Quick start (Mac / Python 3.9+)
 

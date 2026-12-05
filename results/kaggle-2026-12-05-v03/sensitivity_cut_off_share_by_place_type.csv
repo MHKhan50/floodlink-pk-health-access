@@ -1,0 +1,5 @@
+place,"touches water (v0.2, upper bound)",midpoint in water,"start, midpoint and end in water"
+city,0.182,0.091,0.0
+hamlet,0.72,0.673,0.435
+town,0.328,0.213,0.098
+village,0.657,0.57,0.336

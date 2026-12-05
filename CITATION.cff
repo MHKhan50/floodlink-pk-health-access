@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below and cite the external datasets separately."
 title: "FloodLink-PK: Pakistan Flood-Exposure and Emergency Road-Access Research Benchmark"
-version: 0.1.0
+version: 0.3.0
 doi: 10.5281/zenodo.24229218
-date-released: 2026-11-09
+date-released: 2026-12-05
 authors:
   - family-names: Hussain
     given-names: Muzammal

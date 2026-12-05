@@ -1,0 +1,32 @@
+{
+  "snap_m": 2000,
+  "flood_area_km2": 11268.0,
+  "road_km": 56269.9,
+  "flooded_road_km": 16530.6,
+  "any_health_facility": {
+    "demand_points": 2875,
+    "reachable_before": 2869,
+    "reachable_after": 998,
+    "cut_off": 1871,
+    "cut_off_share": 0.6521436040432206,
+    "median_extra_km": 0.9673543853091287,
+    "share_longer_trip": 0.5751503006012024,
+    "within_10km_before": 1043,
+    "within_10km_after": 347,
+    "within_25km_before": 2499,
+    "within_25km_after": 788
+  },
+  "hospital": {
+    "demand_points": 2875,
+    "reachable_before": 2869,
+    "reachable_after": 984,
+    "cut_off": 1885,
+    "cut_off_share": 0.6570233530846985,
+    "median_extra_km": 1.175204580909476,
+    "share_longer_trip": 0.6036585365853658,
+    "within_10km_before": 909,
+    "within_10km_after": 308,
+    "within_25km_before": 2194,
+    "within_25km_after": 711
+  }
+}

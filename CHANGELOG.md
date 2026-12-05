@@ -1,6 +1,10 @@
 # Changelog
 
-## 0.2.0 (in progress)
+## 0.3.0 (5 December 2026)
+
+- `notebooks/kaggle_floodlink_v03_sensitivity.ipynb`: three closure rules (touches water, midpoint in water, start/midpoint/end in water); results in `results/kaggle-2026-12-05-v03/`.
+
+## 0.2.0 (4 December 2026)
 
 - `floodlink_pk.network`: road graph from real polylines, multi-source shortest road distance (SciPy), snapping of points to the network, access summary and flooded length by road class. Optional extra `[real]` (numpy, scipy); the core package still has no dependencies.
 - `notebooks/kaggle_floodlink_v02.ipynb`: first real-data run on Kaggle with the UNOSAT Sindh water extent of 31 August 2022 and OpenStreetMap roads, health facilities and settlements (HOT exports on HDX), downloaded at run time with checksums.

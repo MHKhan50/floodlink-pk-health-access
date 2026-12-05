@@ -1,0 +1,9 @@
+road_class,km,flooded_km,flooded_share
+unclassified,31037.1,10158.4,0.3273
+residential,14673.6,3410.8,0.2324
+tertiary,4137.8,1289.5,0.3116
+track,2815.7,829.0,0.2944
+trunk,1332.8,204.6,0.1535
+secondary,1247.7,457.1,0.3664
+primary,860.4,180.2,0.2094
+motorway,164.9,0.9,0.0055

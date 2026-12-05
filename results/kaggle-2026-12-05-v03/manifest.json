@@ -1,0 +1,48 @@
+{
+  "flood": {
+    "dataset": "satellite-detected-water-extent-in-sindh-province-pakistan-as-of-31-august-2022",
+    "title": "Satellite detected water extent in Sindh Province, Pakistan as of 31 August 2022",
+    "organization": "United Nations Satellite Centre (UNOSAT)",
+    "license": "Creative Commons Attribution Share-Alike (CC BY-SA)",
+    "resource": "FL20220808PAK_SHP.zip",
+    "url": "https://unosat.org/static/unosat_filesystem/3348/FL20220808PAK_SHP.zip",
+    "last_modified": "2023-02-09T18:16:10.812640",
+    "bytes": 285815544,
+    "sha256": "7a06e5e905e59594d17956d4d792878f1645dea70a6917d9a315a9c1867f5165",
+    "layer": "S2_20220831_FloodExtent_Sindh",
+    "analysis_extent_layer": "S2_20220831_AnalysisExtent_Sindh"
+  },
+  "roads": {
+    "dataset": "hotosm_pak_roads",
+    "title": "Roads of Pakistan",
+    "organization": "Humanitarian OpenStreetMap Team (HOT)",
+    "license": "Open Database License (ODC-ODbL)",
+    "resource": "Roads (OSM), GeoPackage",
+    "url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/PAK/roads/hotosm_pak_roads_osm_gpkg.zip",
+    "last_modified": "2026-12-03T04:09:32.264584",
+    "bytes": 268178124,
+    "sha256": "857094b2d568bc496bc608136c53d9cd98db1ee59176b85e4d0eb590ebe51762"
+  },
+  "health": {
+    "dataset": "hotosm_pak_health_facilities",
+    "title": "Health Facilities of Pakistan",
+    "organization": "Humanitarian OpenStreetMap Team (HOT)",
+    "license": "Open Database License (ODC-ODbL)",
+    "resource": "Health Facilities (OSM), GeoPackage",
+    "url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/PAK/health_facilities/hotosm_pak_health_facilities_osm_gpkg.zip",
+    "last_modified": "2026-12-03T04:12:04.142390",
+    "bytes": 551020,
+    "sha256": "66a6439d0470b779bcb76012c563d5e068068cb3e4779610dc0edf73b7af7f1c"
+  },
+  "places": {
+    "dataset": "hotosm_pak_populated_places",
+    "title": "Populated Places of Pakistan",
+    "organization": "Humanitarian OpenStreetMap Team (HOT)",
+    "license": "Open Database License (ODC-ODbL)",
+    "resource": "Populated Places (OSM), GeoPackage",
+    "url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/PAK/populated_places/hotosm_pak_populated_places_osm_gpkg.zip",
+    "last_modified": "2026-12-03T04:13:00.524336",
+    "bytes": 12434220,
+    "sha256": "a65f7dc669ab24a5678ef6fc1e3e33d6ba44f669be8800759d0a904d02165b98"
+  }
+}

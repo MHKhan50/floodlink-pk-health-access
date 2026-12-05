@@ -1,0 +1,4 @@
+rule,closed_km,closed_share_of_roads,cut_off_any_facility,cut_off_share_any,cut_off_hospital,cut_off_share_hospital,median_extra_km_any,within_25km_after_any
+"touches water (v0.2, upper bound)",16530.6,0.294,1871,0.652,1885,0.657,0.97,788
+midpoint in water,12088.5,0.215,1625,0.566,1636,0.57,0.29,1031
+"start, midpoint and end in water",8918.1,0.158,963,0.336,968,0.337,0.12,1488
