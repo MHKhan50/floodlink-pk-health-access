@@ -29,14 +29,57 @@ This is a reproducible research scaffold, not a completed Pakistan field study.
 
 No Pakistan road, hospital, population or flood raster is bundled. The synthetic generator is only for checking the code and experimental protocol. Its output must not be described as observed flood data or evidence of model performance in Pakistan.
 
-## v0.2: first real-data run (in progress)
+## v0.2: first real-data run (4 December 2026)
 
-`notebooks/kaggle_floodlink_v02.ipynb` runs on Kaggle (CPU, internet on). It downloads the UNOSAT Sentinel-2 flood extent for Sindh on 31 August 2022 (flood water only, not permanent rivers; settlements limited to the area UNOSAT analysed) and the Humanitarian OpenStreetMap Team exports of roads, health facilities and settlements from HDX, records their size and SHA-256, and reports:
+`notebooks/kaggle_floodlink_v02.ipynb` (Kaggle, CPU, internet on, about 3 hours) downloads from HDX the UNOSAT
+Sentinel-2 flood extent for Sindh on 31 August 2022 (layer `S2_20220831_FloodExtent_Sindh`: flood water only, not
+permanent rivers) with its analysed-area layer, and the Humanitarian OpenStreetMap Team exports of roads, health
+facilities and settlements. Settlements are limited to the area UNOSAT analysed; facilities anywhere in the study box
+(lon 67.35–69.36, lat 26.71–28.29) count, since people may travel just outside it.
 
-- kilometres of each road class that touch flood water;
-- for every settlement within 2 km of a mapped road, the road distance to the nearest health facility (and hospital) before the flood and with flooded segments removed, and how many settlements lose road access entirely.
+**Inputs.** Analysed area 25,520 km², of which 11,268 km² flood water (44%). 56,270 km of drivable OSM roads,
+83 health facilities (66 hospitals), 2,885 settlements (2,641 villages, 172 hamlets, 61 towns, 11 cities); 2,875 lie
+within 2 km of a mapped road.
 
-Treating every segment that touches satellite water as closed is a stress test and gives an upper bound on disruption. The graph and access code is in `src/floodlink_pk/network.py` and is tested offline on toy networks. Results will be added here after the run.
+**Roads touching flood water: 16,531 km, 29% of the network.**
+
+| Road class | km | touching flood water |
+|---|---|---|
+| secondary | 1,248 | 36.6% |
+| unclassified | 31,037 | 32.7% |
+| tertiary | 4,138 | 31.2% |
+| track | 2,816 | 29.4% |
+| residential | 14,674 | 23.2% |
+| primary | 860 | 21.0% |
+| trunk | 1,333 | 15.4% |
+| motorway | 165 | 0.6% |
+
+**Access to health care with those roads closed** (2,875 settlements):
+
+| | before | after | cut off |
+|---|---|---|---|
+| reach any health facility | 2,869 | 998 | **1,871 (65.2%)** |
+| reach a hospital | 2,869 | 984 | **1,885 (65.7%)** |
+| any facility within 25 km by road | 2,499 | 788 | |
+
+Settlements cut off from every facility: hamlets 72.0%, villages 65.7%, towns 32.8%, cities 18.2%. Settlements that
+still reach a facility travel a median 1.0 km further, and 58% of them have a longer trip.
+
+**How to read this.** Closing every road segment that touches satellite-detected water is a stress test, so these
+figures are an **upper bound**:
+- raised roads and embankments can stay passable while the fields beside them are under water, and 10 m Sentinel-2
+  pixels at a road edge can mark the road as flooded;
+- clouds hide water from an optical satellite, which works the other way (missed flooding);
+- OpenStreetMap is incomplete in rural Sindh: 83 facilities is surely fewer than exist, and missing roads or
+  facilities change distances;
+- flooded facilities are not removed, settlements are not weighted by population, and one date is one snapshot.
+
+The direction is robust: smaller places lost access far more often than towns and cities, and minor roads flooded
+more than trunk roads and motorways. The size of the effect is not yet a measured result.
+
+**Next (v0.3): sensitivity analysis** before any paper: count a segment as closed only if its midpoint, or more than
+half its length, lies in flood water, and after shrinking the flood polygons by 10–20 m; weight settlements by
+population (WorldPop); check facility counts against an official list.
 
 ## Quick start (Mac / Python 3.9+)
 
