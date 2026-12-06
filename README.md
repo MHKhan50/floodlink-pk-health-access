@@ -110,11 +110,41 @@ What this shows:
 3. **Detours shrink, losses do not.** Settlements that stay connected travel a median 0.97 km further under the
    broadest rule and 0.12 km under the strictest. The main effect of the flood is loss of access, not longer trips.
 
+## v0.4: edge pixels and population (6 December 2026)
+
+`notebooks/kaggle_floodlink_v04_edge_population.ipynb` adds the two checks listed as open in v0.3: shrink the flood
+polygons by 10 and 20 m (flood maps are least reliable at their edges), and count **people** rather than settlements,
+using WorldPop 2020 (constrained, 100 m) assigned to the nearest mapped settlement within 5 km. 11.72 million people
+live in the analysed area; 11.18 million (95.4%) are assigned to a settlement. Output in
+`results/kaggle-2026-12-06-v04/`.
+
+| Closure rule | Settlements cut off | People cut off | Share of people |
+|---|---|---|---|
+| touches water (v0.2, upper bound) | 65.2% | 5,221,413 | 46.8% |
+| midpoint in water | 56.6% | 3,651,013 | 32.7% |
+| start, midpoint and end in water | 33.6% | 1,691,163 | 15.1% |
+| touches water, flood shrunk 10 m | 47.2% | 2,886,587 | 25.9% |
+| midpoint in water, flood shrunk 10 m | 28.7% | 1,437,368 | 12.9% |
+| touches water, flood shrunk 20 m | 31.5% | 1,583,656 | 14.2% |
+| midpoint in water, flood shrunk 20 m | 20.3% | 886,670 | 7.9% |
+
+What v0.4 shows:
+1. **People are cut off less often than settlements.** Under every rule the share of people is about 0.4 to 0.7 times
+   the share of settlements, because the places that lose access are mostly small villages and hamlets, while towns
+   and cities, where more people live, keep it more often.
+2. **Edge pixels matter as much as the closure rule.** Shrinking the flood edge by only 10 m lowers the people cut off
+   under the "touches" rule from 5.2 to 2.9 million; 20 m lowers it to 1.6 million, close to the strictest rule.
+   Thin slivers of water along road edges drive the upper bound.
+3. **A defensible range rather than one number.** Across the seven settings, between 0.9 and 5.2 million people (8% to
+   47%) lose road access to every mapped health facility. The strict and shrunk settings cluster at 0.9 to 1.7
+   million (8% to 15%), which is the range we would report as the central estimate; the upper bound shows how much a
+   naive overlay can overstate it.
+
 **Still open before a paper:**
-- shrink the flood polygons by 10–20 m to test edge pixels;
-- weight settlements by population (WorldPop);
 - check the 83 OSM facilities against an official facility list;
-- add a second date to see recovery.
+- add a second flood date to see recovery;
+- validate the flood extent against a second sensor (the file contains Sentinel-1, Sentinel-2, Landsat 8 and VIIRS
+  layers).
 
 ## Quick start (Mac / Python 3.9+)
 

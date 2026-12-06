@@ -1,0 +1,124 @@
+--[1] 463b549 Kaggle Notebook | FloodLink-PK v0.4 Edge Pixels and Population (CPU) | Version 1
+
+..............
+----------------------------------------------------------------------
+Ran 14 tests in 0.062s
+
+OK
+
+
+--[3] flood dataset: Satellite detected water extent in Sindh Province, Pakistan as of 31 August 2022
+   resource: FL20220808PAK_gdb.zip | Geodatabase | FL20220808PAK_gdb.zip
+   resource: FL20220808PAK_SHP.zip | SHP | FL20220808PAK_SHP.zip
+   resource: UNOSAT_Population_Exposure_FL20220808PAK_31Aug2022_Sindh.xlsx | XLSX | UNOSAT_Population_Exposure_FL20220808PAK_31Aug2022_Sindh.xlsx
+flood: Satellite detected water extent in Sindh Province, Pakistan as of 31 August 2022 | FL20220808PAK_SHP.zip | 285.8 MB
+roads: Roads of Pakistan | Roads (OSM), GeoPackage | 268.2 MB
+health: Health Facilities of Pakistan | Health Facilities (OSM), GeoPackage | 0.6 MB
+places: Populated Places of Pakistan | Populated Places (OSM), GeoPackage | 12.4 MB
+
+--[3] 2262
+--[5] flood_FL20220808PAK_SHP.zip: layers ['FL20220808PAK_SHP/LS8_20220829_AnalysisExtent_Punjab_Sindh.shp', 'FL20220808PAK_SHP/LS8_20220829_FloodExtent_Punjab_Sindh.shp', 'FL20220808PAK_SHP/LS8_20220829_WaterExtent_Punjab_Sindh.shp', 'FL20220808PAK_SHP/S1_20220806_AnalysisExtent_Sindh.shp', 'FL20220808PAK_SHP/S1_20220806_FloodExtent_Sindh.shp', 'FL20220808PAK_SHP/S1_20220806_WaterExtent_Sindh.shp', 'FL20220808PAK_SHP/S1_20220815_AnalysisExtent_SindhProvince.shp', 'FL20220808PAK_SHP/S1_20220815_FloodExtent_SindhProvince.shp', 'FL20220808PAK_SHP/S1_20220815_WaterExtent_SindhProvince.shp', 'FL20220808PAK_SHP/S1_20220827_AnalysisExtent_Sindh_Balochistan.shp', 'FL20220808PAK_SHP/S1_20220827_FloodExtent_Sindh_Balochistan.shp', 'FL20220808PAK_SHP/S2_20220831_AnalysisExtent_Sindh.shp', 'FL20220808PAK_SHP/S2_20220831_FloodExtent_Sindh.shp', 'FL20220808PAK_SHP/S2_20220831_WaterExtent_Sindh.shp', 'FL20220808PAK_SHP/VIIRS_20220701_20220831_FloodExtent_PAK.shp', 'FL20220808PAK_SHP/VIIRS_20220712_20220721_AnalysisExtent_PAK.shp', 'FL20220808PAK_SHP/VIIRS_20220712_20220721_CloudObstruction_PAK.shp', 'FL20220808PAK_SHP/VIIRS_20220712_20220721_FloodExtent_PAK.shp', 'FL20220808PAK_SHP/VIIRS_20220801_20220829_FloodExtent_PAK.shp', 'FL20220808PAK_SHP/VIIRS_20220803_20220823_AnalysisExtent_PAK.shp', 'FL20220808PAK_SHP/VIIRS_20220803_20220823_CloudObstruction_PAK.shp', 'FL20220808PAK_SHP/VIIRS_20220803_20220823_FloodExtent_PAK.shp']
+reading layer: FL20220808PAK_SHP/S2_20220831_FloodExtent_Sindh.shp
+flood_FL20220808PAK_SHP.zip: layers ['FL20220808PAK_SHP/LS8_20220829_AnalysisExtent_Punjab_Sindh.shp', 'FL20220808PAK_SHP/LS8_20220829_FloodExtent_Punjab_Sindh.shp', 'FL20220808PAK_SHP/LS8_20220829_WaterExtent_Punjab_Sindh.shp', 'FL20220808PAK_SHP/S1_20220806_AnalysisExtent_Sindh.shp', 'FL20220808PAK_SHP/S1_20220806_FloodExtent_Sindh.shp', 'FL20220808PAK_SHP/S1_20220806_WaterExtent_Sindh.shp', 'FL20220808PAK_SHP/S1_20220815_AnalysisExtent_SindhProvince.shp', 'FL20220808PAK_SHP/S1_20220815_FloodExtent_SindhProvince.shp', 'FL20220808PAK_SHP/S1_20220815_WaterExtent_SindhProvince.shp', 'FL20220808PAK_SHP/S1_20220827_AnalysisExtent_Sindh_Balochistan.shp', 'FL20220808PAK_SHP/S1_20220827_FloodExtent_Sindh_Balochistan.shp', 'FL20220808PAK_SHP/S2_20220831_AnalysisExtent_Sindh.shp', 'FL20220808PAK_SHP/S2_20220831_FloodExtent_Sindh.shp', 'FL20220808PAK_SHP/S2_20220831_WaterExtent_Sindh.shp', 'FL20220808PAK_SHP/VIIRS_20220701_20220831_FloodExtent_PAK.shp', 'FL20220808PAK_SHP/VIIRS_20220712_20220721_AnalysisExtent_PAK.shp', 'FL20220808PAK_SHP/VIIRS_20220712_20220721_CloudObstruction_PAK.shp', 'FL20220808PAK_SHP/VIIRS_20220712_20220721_FloodExtent_PAK.shp', 'FL20220808PAK_SHP/VIIRS_20220801_20220829_FloodExtent_PAK.shp', 'FL20220808PAK_SHP/VIIRS_20220803_20220823_AnalysisExtent_PAK.shp', 'FL20220808PAK_SHP/VIIRS_20220803_20220823_CloudObstruction_PAK.shp', 'FL20220808PAK_SHP/VIIRS_20220803_20220823_FloodExtent_PAK.shp']
+reading layer: FL20220808PAK_SHP/S2_20220831_AnalysisExtent_Sindh.shp
+flood polygons: 3; analysed area 25,520 km²; study box lon 67.35–69.36, lat 26.71–28.29
+flood water area in the file: 11,268 km²
+roads_hotosm_pak_roads_osm_gpkg.zip: layers ['roads.gpkg', 'metadata.json']
+reading layer: roads.gpkg
+drivable road lines: 100,931
+health_hotosm_pak_health_facilities_osm_gpkg.zip: layers ['health_facilities.gpkg', 'metadata.json']
+reading layer: health_facilities.gpkg
+places_hotosm_pak_populated_places_osm_gpkg.zip: layers ['populated_places.gpkg', 'metadata.json']
+reading layer: populated_places.gpkg
+health facilities in the study box: 83 (hospitals 66); settlements inside the analysed area: 2,885
+{'village': 2641, 'hamlet': 172, 'town': 61, 'city': 11}
+
+--[7] graph: 1,338,576 nodes, 1,378,431 straight segments, 56,270 km
+segments touching flood water: 334,293 (16,531 km)
+
+--[7]      road_class       km  flooded_km  flooded_share
+0  unclassified  31037.1     10158.4         0.3273
+1   residential  14673.6      3410.8         0.2324
+2      tertiary   4137.8      1289.5         0.3116
+3         track   2815.7       829.0         0.2944
+4         trunk   1332.8       204.6         0.1535
+5     secondary   1247.7       457.1         0.3664
+6       primary    860.4       180.2         0.2094
+7      motorway    164.9         0.9         0.0055
+--[9] snapped within 2000 m: facilities 83/83, settlements 2,875/2,885
+{
+  "snap_m": 2000,
+  "flood_area_km2": 11268.0,
+  "road_km": 56269.9,
+  "flooded_road_km": 16530.6,
+  "any_health_facility": {
+    "demand_points": 2875,
+    "reachable_before": 2869,
+    "reachable_after": 998,
+    "cut_off": 1871,
+    "cut_off_share": 0.6521436040432206,
+    "median_extra_km": 0.9673543853091287,
+    "share_longer_trip": 0.5751503006012024,
+    "within_10km_before": 1043,
+    "within_10km_after": 347,
+    "within_25km_before": 2499,
+    "within_25km_after": 788
+  },
+  "hospital": {
+    "demand_points": 2875,
+    "reachable_before": 2869,
+    "reachable_after": 984,
+    "cut_off": 1885,
+    "cut_off_share": 0.6570233530846985,
+    "median_extra_km": 1.175204580909476,
+    "share_longer_trip": 0.6036585365853658,
+    "within_10km_before": 909,
+    "within_10km_after": 308,
+    "within_25km_before": 2194,
+    "within_25km_after": 711
+  }
+}
+
+--[10]          settlements_with_road_access  cut_off_by_flooded_roads  share_cut_off
+place                                                                         
+village                          2629                      1728          0.657
+hamlet                            168                       121          0.720
+town                               61                        20          0.328
+city                               11                         2          0.182
+--[12]                              rule  closed_km  closed_share_of_roads  cut_off_any_facility  cut_off_share_any  cut_off_hospital  cut_off_share_hospital  median_extra_km_any  within_25km_after_any
+touches water (v0.2, upper bound)    16530.6                  0.294                  1871              0.652              1885                   0.657                 0.97                    788
+                midpoint in water    12088.5                  0.215                  1625              0.566              1636                   0.570                 0.29                   1031
+ start, midpoint and end in water     8918.1                  0.158                   963              0.336               968                   0.337                 0.12                   1488
+
+Share cut off from every facility, by settlement type:
+         touches water (v0.2, upper bound)  midpoint in water  start, midpoint and end in water
+place                                                                                          
+city                                 0.182              0.091                             0.000
+hamlet                               0.720              0.673                             0.435
+town                                 0.328              0.213                             0.098
+village                              0.657              0.570                             0.336
+
+--[14] shrink 10 m done
+shrink 20 m done
+ shrink_m                              rule  closed_km  cut_off_any_facility  cut_off_share_any
+        0 touches water (v0.2, upper bound)    16530.6                  1871              0.652
+        0                 midpoint in water    12088.5                  1625              0.566
+       10                     touches water    11678.3                  1355              0.472
+       10                 midpoint in water     8354.0                   823              0.287
+       20                     touches water     9224.8                   903              0.315
+       20                 midpoint in water     6985.4                   582              0.203
+
+--[16] population: https://data.worldpop.org/GIS/Population/Global_2000_2020_Constrained/2020/BSGM/PAK/pak_ppp_2020_constrained.tif 34 MB
+population in analysed area: 11,718,540; assigned to a settlement within 5 km: 11,179,459 (95.4%)
+                                rule  settlements_cut_off_share  people_cut_off  people_cut_off_share
+   touches water (v0.2, upper bound)                      0.652         5221413                 0.468
+                   midpoint in water                      0.566         3651013                 0.327
+    start, midpoint and end in water                      0.336         1691163                 0.151
+    touches water, flood shrunk 10 m                      0.472         2886587                 0.259
+midpoint in water, flood shrunk 10 m                      0.287         1437368                 0.129
+    touches water, flood shrunk 20 m                      0.315         1583656                 0.142
+midpoint in water, flood shrunk 20 m                      0.203          886670                 0.079
+
+--[18] <Figure size 900x1000 with 1 Axes>
+--[18] saved /kaggle/working/floodlink_v04_results.zip
+
