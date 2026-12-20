@@ -205,3 +205,9 @@ The project code is released under the MIT License. External datasets retain the
 ## Citation
 
 Cite this software with the metadata in `CITATION.cff` (DOI: [10.5281/zenodo.24229218](https://doi.org/10.5281/zenodo.24229218)). No peer-reviewed publication is claimed for this version. Cite the source datasets and studies separately as listed in `docs/SOURCES.md`.
+
+## Authors
+
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
