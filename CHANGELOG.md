@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 (6 December 2026)
+
+- `notebooks/kaggle_floodlink_v04_edge_population.ipynb`: flood polygons shrunk by 10 and 20 m, and people counted with WorldPop 2020 (constrained, 100 m) assigned to the nearest settlement within 5 km; results in `results/kaggle-2026-12-06-v04/`. Across seven settings 0.9 to 5.2 million people (8% to 47%) lose road access to every mapped health facility.
+
 ## 0.3.0 (5 December 2026)
 
 - `notebooks/kaggle_floodlink_v03_sensitivity.ipynb`: three closure rules (touches water, midpoint in water, start/midpoint/end in water); results in `results/kaggle-2026-12-05-v03/`.

@@ -3,7 +3,7 @@ message: "If you use this software, please cite it as below and cite the externa
 title: "FloodLink-PK: Pakistan Flood-Exposure and Emergency Road-Access Research Benchmark"
 version: 0.4.0
 doi: 10.5281/zenodo.24229218
-date-released: 2026-12-05
+date-released: 2026-12-25
 authors:
   - family-names: Hussain
     given-names: Muzammal
